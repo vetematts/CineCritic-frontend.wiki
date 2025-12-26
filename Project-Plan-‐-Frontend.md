@@ -105,5 +105,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## 2.6 Unit Testing
 Testing is done using Vitetest. It is also compatible with some of Jest APIs.
-[Vitest](https://www.npmjs.com/package/vitest)
-npm install vitest jsdom @testing-library/react @testing-library/jest-dom @testing-library/user-event --save-dev
+
